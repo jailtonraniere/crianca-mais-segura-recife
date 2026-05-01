@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criança Mais Segura Recife — Sistema Digital de Pulseira e Carteirinha com QR Code</title>
+    <meta name="description" content="Sistema digital da Prefeitura do Recife para identificação preventiva de crianças em grandes eventos públicos. Cadastre, emita carteirinhas e pulseiras com QR Code.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#003e6f",
+                        "primary-container": "#005596",
+                        "primary-fixed": "#d3e4ff",
+                        "primary-fixed-dim": "#a2c9ff",
+                        "on-primary": "#ffffff",
+                        "on-primary-container": "#a4caff",
+                        "on-primary-fixed": "#001c38",
+                        "on-primary-fixed-variant": "#004881",
+                        "inverse-primary": "#a2c9ff",
+                        "secondary": "#006e1c",
+                        "secondary-container": "#91f78e",
+                        "secondary-fixed": "#94f990",
+                        "secondary-fixed-dim": "#78dc77",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-container": "#00731e",
+                        "on-secondary-fixed": "#002204",
+                        "on-secondary-fixed-variant": "#005313",
+                        "tertiary": "#4d3900",
+                        "tertiary-container": "#6a4f00",
+                        "tertiary-fixed": "#ffdf9b",
+                        "tertiary-fixed-dim": "#edc157",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-container": "#eec158",
+                        "on-tertiary-fixed": "#251a00",
+                        "on-tertiary-fixed-variant": "#5b4300",
+                        "error": "#ba1a1a",
+                        "error-container": "#ffdad6",
+                        "on-error": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "surface": "#f8f9fa",
+                        "surface-bright": "#f8f9fa",
+                        "surface-dim": "#d9dadb",
+                        "surface-tint": "#1b60a2",
+                        "surface-variant": "#e1e3e4",
+                        "surface-container": "#edeeef",
+                        "surface-container-low": "#f3f4f5",
+                        "surface-container-high": "#e7e8e9",
+                        "surface-container-highest": "#e1e3e4",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#191c1d",
+                        "on-surface-variant": "#414750",
+                        "on-background": "#191c1d",
+                        "background": "#f8f9fa",
+                        "outline": "#727781",
+                        "outline-variant": "#c1c7d2",
+                        "inverse-surface": "#2e3132",
+                        "inverse-on-surface": "#f0f1f2",
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.25rem",
+                        lg: "0.5rem",
+                        xl: "0.75rem",
+                        "2xl": "1rem",
+                        "3xl": "1.5rem",
+                        full: "9999px",
+                    },
+                    spacing: {
+                        xs: "4px",
+                        sm: "12px",
+                        base: "8px",
+                        md: "24px",
+                        lg: "48px",
+                        xl: "80px",
+                        gutter: "24px",
+                        margin: "32px",
+                    },
+                    fontFamily: {
+                        sans: ["Public Sans", "system-ui", "sans-serif"],
+                    },
+                    fontSize: {
+                        "label-sm": ["12px", { lineHeight: "1.2", fontWeight: "500" }],
+                        "label-bold": ["14px", { lineHeight: "1.2", fontWeight: "600" }],
+                        "body-md": ["16px", { lineHeight: "1.6", fontWeight: "400" }],
+                        "body-lg": ["18px", { lineHeight: "1.6", fontWeight: "400" }],
+                        "headline-md": ["24px", { lineHeight: "1.4", fontWeight: "600" }],
+                        "headline-lg": ["32px", { lineHeight: "1.3", fontWeight: "700" }],
+                        "display": ["48px", { lineHeight: "1.2", fontWeight: "700" }],
+                    },
+                },
+            },
+        };
+    </script>
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/styles.css?v=4">
+</head>
+<body class="bg-surface text-on-surface font-sans antialiased min-h-screen flex flex-col">
+    <!-- App Root -->
+    <div id="app"></div>
+    
+    <!-- QR Code Generator Library -->
+    <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
+    
+    <!-- Application -->
+    <script src="js/app.js?v=4"></script>
+    <script src="js/screens-citizen.js?v=4"></script>
+    <script src="js/screens-team.js?v=4"></script>
+    <script src="js/screens-admin.js?v=4"></script>
+</body>
+</html>
